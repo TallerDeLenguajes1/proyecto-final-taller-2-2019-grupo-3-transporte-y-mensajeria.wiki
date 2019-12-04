@@ -1,0 +1,1 @@
+![](C:\Users\fvg\Desktop\proyectoParadigmas\Img Paradigmas)
