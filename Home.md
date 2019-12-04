@@ -11,7 +11,12 @@
 ##  Guía de uso
 
 ## Recursos Añadidos
-### LiveCharts. 
+### LiveCharts
 Esto nos ofrecerá una visualización de datos simple, flexible, interactiva y potente para .Net.
 Utilizaremos esta herramienta para poder graficar los datos de nuestra empresa.
-Es gratis y open source porque tiene mejoras y soluciones constantes, debido a la comunidad de Github. Y cuenta con muchos ejemplos. Documentacion: [LiveCharts](https://lvcharts.net/)
+Es gratis y open source por lo que tiene mejoras y soluciones constantes, debido a la comunidad de Github. Y cuenta con muchos ejemplos. Documentacion: [LiveCharts](https://lvcharts.net/)
+### iTextSharp
+.NET Framework no contiene ninguna forma nativa de trabajar con archivos PDF. Por lo tanto, si desea generar o trabajar con archivos PDF como parte de su aplicación, tendrá que confiar en uno de los muchos componentes de terceros que están disponibles. Y aquí aparece iTextSharp. El principal problema con iTextSharp es que carece de documentación oficial. Pero en esta pagina [tutorial](https://www.mikesdotnetting.com/Article/80/Create-PDFs-in-ASP.NET-getting-started-with-iTextSharp) se trataran todos los conceptos utilizados, de manera seria y con muchos ejemplos.
+
+
+
