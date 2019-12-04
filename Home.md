@@ -9,7 +9,7 @@
 ##  Entidad Relación
 (imagen)
 ##  Guía de uso
-
+(imagenes)
 ## Recursos Añadidos
 ### LiveCharts
 Esto nos ofrecerá una visualización de datos simple, flexible, interactiva y potente para .Net.
