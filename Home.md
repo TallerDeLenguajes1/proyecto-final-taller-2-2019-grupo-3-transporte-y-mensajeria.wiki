@@ -9,3 +9,9 @@
 ##  Entidad Relación
 (imagen)
 ##  Guía de uso
+
+## Recursos Añadidos
+### LiveCharts. 
+Esto nos ofrecerá una visualización de datos simple, flexible, interactiva y potente para .Net.
+Utilizaremos esta herramienta para poder graficar los datos de nuestra empresa.
+Es gratis y open source porque tiene mejoras y soluciones constantes, debido a la comunidad de Github. Y cuenta con muchos ejemplos. Documentacion: [LiveCharts](https://lvcharts.net/)
