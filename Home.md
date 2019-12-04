@@ -11,6 +11,7 @@
 ![Entidad Relacion](https://trello-attachments.s3.amazonaws.com/5dbc8a280b2c930796533ee6/5dc4e6810f51e505bd911215/d3aca4359bf012146b1c1bf0ae0cc4cd/Entidad_Relacion.png)
 [Diagrama Entidad Relacion (Ver)](https://trello-attachments.s3.amazonaws.com/5dbc8a280b2c930796533ee6/5dc4e6810f51e505bd911215/d3aca4359bf012146b1c1bf0ae0cc4cd/Entidad_Relacion.png)
 ##  Guía de uso
+![Grafica de Envios](https://trello-attachments.s3.amazonaws.com/5dbc8a280b2c930796533ee6/5de800caf79d0f73e9499c1c/1bbc35e991b1b24ccb0214533f11e45f/Caratula_wiki.png)
 ![Alta de Vehiculos](https://trello-attachments.s3.amazonaws.com/5dbc8a280b2c930796533ee6/5de800caf79d0f73e9499c1c/145583756062b10c78c37b58c43cd71b/altaVe.jpg)
 
 ![Alta Clientes](https://trello-attachments.s3.amazonaws.com/5dbc8a280b2c930796533ee6/5de800caf79d0f73e9499c1c/81e41ab6f76dd3aec77090bd60df8b59/Alta_Cliente.jpg)
