@@ -9,7 +9,11 @@
 ##  Entidad Relación
 ![Entidad Relacion](https://trello-attachments.s3.amazonaws.com/5dbc8a280b2c930796533ee6/5dc4e6810f51e505bd911215/d3aca4359bf012146b1c1bf0ae0cc4cd/Entidad_Relacion.png)
 ##  Guía de uso
-(imagenes)
+![Alta de Vehiculos](https://trello-attachments.s3.amazonaws.com/5dbc8a280b2c930796533ee6/5de800caf79d0f73e9499c1c/145583756062b10c78c37b58c43cd71b/altaVe.jpg)
+
+![Alta Clientes](https://trello-attachments.s3.amazonaws.com/5dbc8a280b2c930796533ee6/5de800caf79d0f73e9499c1c/81e41ab6f76dd3aec77090bd60df8b59/Alta_Cliente.jpg)
+
+![Alta de Envio](https://trello-attachments.s3.amazonaws.com/5dbc8a280b2c930796533ee6/5de800caf79d0f73e9499c1c/fb696e3a054bb08d97ab78c50a0bbf87/Envios.jpg)
 ## Recursos Añadidos
 ### LiveCharts
 Esto nos ofrecerá una visualización de datos simple, flexible, interactiva y potente para .Net.
